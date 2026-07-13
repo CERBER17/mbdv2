@@ -7,12 +7,12 @@ export default defineConfig({
   server: {
     proxy: {
       '/api': {
-        target: 'https://uleman-digital-backend-production.up.railway.app',
+        target: 'https://mbdv2-production.up.railway.app/',
         changeOrigin: true,
         secure: false,
       },
       '/uploads': {
-        target: 'https://uleman-digital-backend-production.up.railway.app',
+        target: 'https://mbdv2-production.up.railway.app/',
         changeOrigin: true,
         secure: false,
       }
